@@ -1,18 +1,30 @@
 <h1 align="center">Hi 👋, I'm Zafir</h1>
-<h3 align="center">A full stack web developer from NYC</h3>
+<h3 align="center">A full stack software engineer from NYC</h3>
 
-- 🔭 I’m currently working on [Filtos](https://github.com/zafirhsn/filtos-frontend)
+- 💼 I work on backend, infrastructure and tooling for AI-powered computer vision products
 
-- 👨‍💻 All of my projects are available at [https://www.zafirhasan.com](https://www.zafirhasan.com)
+- 🔭 I'm currently working on AWS SDK and PHP 8.4 upgrades, an AWS account migration, and better observability for a large legacy API
+
+- 🌱 I'm learning Go, more AWS, and AI developer tooling
+
+- 👨‍💻 All of my personal projects are available at [https://www.zafirhasan.com](https://www.zafirhasan.com)
 
 - 📫 How to reach me **zh754@nyu.edu**
 
 <h4>Languages and Tools</h4>
 <ul>
-  <li>JavaScript</li>
+  <li>PHP / Laravel</li>
+  <li>JavaScript / TypeScript</li>
+  <li>React / Redux-Saga</li>
   <li>Vue</li>
-  <li>CSS/SCSS</li>
-  <li>Laravel/PHP</li>
   <li>Node.js</li>
   <li>Python</li>
- </ul>
+  <li>Go</li>
+  <li>CSS/SCSS</li>
+  <li>MySQL</li>
+  <li>Docker</li>
+  <li>Nginx</li>
+  <li>GitHub Actions</li>
+  <li>AWS (S3, RDS, Lambda, STS)</li>
+  <li>New Relic</li>
+</ul>
