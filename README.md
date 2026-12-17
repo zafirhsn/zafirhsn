@@ -20,9 +20,9 @@
   <li>Node.js</li>
   <li>Python</li>
   <li>Go</li>
-  <li>CSS/SCSS</li>
   <li>MySQL</li>
   <li>Docker</li>
+  <li>Kubernetes</li>
   <li>Nginx</li>
   <li>GitHub Actions</li>
   <li>AWS (S3, RDS, Lambda, STS)</li>
